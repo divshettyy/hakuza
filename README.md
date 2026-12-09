@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > **This repository has been merged into [divshettyy/pentest-toolkit](https://github.com/divshettyy/pentest-toolkit).**
-> The hakuza framework now lives there under [`hakuza/`](https://github.com/divshettyy/pentest-toolkit/tree/master/hakuza), with its full commit history preserved. This standalone repo is archived and read-only.
+> The hakuza framework now lives there under [`hakuza/`](https://github.com/divshettyy/pentest-toolkit/tree/master/hakuza), with its full commit history preserved. This is the historical standalone repository. File new issues and propose fixes in [pentest-toolkit](https://github.com/divshettyy/pentest-toolkit/issues).
 
 # HAKUZA — Unified Penetration Testing Platform
 
