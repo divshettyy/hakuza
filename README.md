@@ -2,6 +2,8 @@
 > **This repository has been merged into [divshettyy/pentest-toolkit](https://github.com/divshettyy/pentest-toolkit).**
 > The hakuza framework now lives there under [`hakuza/`](https://github.com/divshettyy/pentest-toolkit/tree/master/hakuza), with its full commit history preserved. This is the historical standalone repository. File new issues and propose fixes in [pentest-toolkit](https://github.com/divshettyy/pentest-toolkit/issues).
 
+> Historical archive pending: this repo will be archived only after Vin's explicit approval; until then it stays readable. Technique library defines 34 techniques (older 250+ claims withdrawn).
+>
 # HAKUZA — Unified Penetration Testing Platform
 
 An AI-augmented CLI that runs the full lifecycle of a security engagement — recon, scanning, findings management, exploitation-chain reasoning, and reporting — from one tool, backed by a local SQLite engagement database and Anthropic's Claude for triage and analysis.
